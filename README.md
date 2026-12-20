@@ -74,8 +74,7 @@ The repository contains the Python implementations, experimental datasets, and v
 Clone the repository:
 
 ```bash
-git clone https://github.com/Mrphysco06/classical-vs-quantum-factorization.git
-cd classical-vs-quantum-factorization
+git clone [https://github.com/Mrphysco06/classical-vs-quantum-factorization.git](https://github.com/Mrphysco06/shor-s-algo-quantum-simulation-vs-classical-computation
 ```
 
 Install the required dependencies:
